@@ -1,0 +1,252 @@
+PRODUCT REQUIREMENTS DOCUMENT (PRD)
+
+Project Title: News Sentiment Analyzer using NLP
+
+  --------------------------------------------------
+  1. Project Overview
+  --------------------------------------------------
+  The News Sentiment Analyzer is a Natural Language
+  Processing (NLP) based micro project designed to
+  analyze the sentiment of news headlines or
+  articles. The system classifies news text into
+  three sentiment categories:
+
+  • Positive News (+VE) • Negative News (-VE) •
+  Neutral News
+
+  The goal of the project is to demonstrate how
+  machine learning and NLP techniques can be used to
+  understand the emotional tone or sentiment present
+  in textual news content. This project will help
+  automate the analysis of large volumes of news
+  data from multiple domains such as politics,
+  technology, business, health, sports, and
+  entertainment.
+  --------------------------------------------------
+
+2. Problem Statement
+
+Every day thousands of news articles are published online. Manually
+reading and understanding the sentiment of these articles is
+time‑consuming and inefficient.
+
+Organizations, analysts, and researchers often need to quickly
+understand whether news is positive, negative, or neutral to evaluate
+market reactions, political impact, or public sentiment.
+
+Currently many systems require manual analysis or complex tools which
+are not easily accessible to beginners.
+
+  --------------------------------------------------
+  3. Proposed Solution
+  --------------------------------------------------
+  The proposed system is a Python-based News
+  Sentiment Analyzer that uses Natural Language
+  Processing techniques to automatically classify
+  the sentiment of news content.
+
+  The system will:
+
+  1. Collect and use a dataset of news articles. 2.
+  Preprocess the text using NLP techniques. 3.
+  Convert the text into numerical vectors using
+  TF-IDF. 4. Train a machine learning model
+  (Multinomial Naive Bayes). 5. Predict the
+  sentiment of new user input news text.
+
+  This solution provides a simple and efficient way
+  to analyze news sentiment automatically.
+  --------------------------------------------------
+
+4. Objectives of the Project
+
+• To understand Natural Language Processing concepts. • To implement
+text preprocessing techniques. • To apply TF-IDF vectorization for text
+feature extraction. • To train a machine learning model for sentiment
+classification. • To allow real-time prediction of user-input news text.
+• To evaluate the performance of the sentiment classification model.
+
+  --------------------------------------------------
+  5. Scope of the Project
+  --------------------------------------------------
+  The system focuses on analyzing English news
+  headlines and short news articles.
+
+  Domains included in the dataset: • Politics •
+  Technology • Business • Health • Sports •
+  Entertainment
+
+  The project demonstrates the fundamental NLP
+  pipeline but does not include real-time news
+  scraping or large-scale production deployment.
+  --------------------------------------------------
+
+6. System Architecture
+
+User Input | v Text Preprocessing | v TF-IDF Feature Extraction | v
+Machine Learning Model (Naive Bayes) | v Sentiment Prediction | v Output
+(+VE / -VE / Neutral)
+
+  ----------------------------
+  7. Functional Requirements
+  ----------------------------
+
+FR1: The system must load a news dataset containing titles,
+descriptions, and sentiment labels.
+
+FR2: The system must preprocess text using: • Lowercasing • Removing
+punctuation • Removing numbers • Tokenization • Stopword removal •
+Stemming or Lemmatization (optional)
+
+FR3: The system must convert text data into numerical format using
+TF-IDF Vectorization.
+
+FR4: The system must split the dataset into training and testing
+datasets.
+
+FR5: The system must train a Multinomial Naive Bayes classification
+model.
+
+FR6: The system must evaluate model performance using: • Accuracy Score
+• Precision • Recall • F1-score
+
+FR7: The system must accept user input news text and predict sentiment.
+
+FR8: The system must display the predicted sentiment clearly.
+
+  --------------------------------
+  8. Non-Functional Requirements
+  --------------------------------
+
+Performance: The system should provide sentiment predictions within a
+few seconds.
+
+Usability: The program should be simple to run using Python or Jupyter
+Notebook.
+
+Scalability: The system should be able to handle larger datasets if
+required.
+
+Reliability: The sentiment prediction should maintain acceptable
+accuracy using standard ML models.
+
+  -------------------------
+  9. Dataset Requirements
+  -------------------------
+
+Dataset must contain the following columns:
+
+• title (News headline) • description / summary (News article summary) •
+sentiment / label (Positive, Negative, Neutral)
+
+Example Record:
+
+title: “Stock markets surge after economic recovery announcement”
+description: “Global markets reacted positively after economic growth
+indicators improved.” sentiment: Positive
+
+Possible dataset sources:
+
+Kaggle News Datasets https://www.kaggle.com/
+
+  ----------------------
+  10. Technology Stack
+  ----------------------
+
+Programming Language: Python
+
+Libraries:
+
+• pandas – Data manipulation and dataset handling • numpy – Numerical
+operations • scikit-learn – Machine learning models and evaluation •
+nltk – Natural language processing • re – Regular expressions for text
+cleaning • string – Handling punctuation characters
+
+Development Environment: • Jupyter Notebook or Python IDE
+
+  ----------------------------
+  11. Machine Learning Model
+  ----------------------------
+
+The project uses Multinomial Naive Bayes, a probabilistic machine
+learning algorithm commonly used for text classification problems.
+
+Advantages:
+
+• Fast training and prediction • Works well with TF-IDF features •
+Suitable for NLP tasks such as sentiment analysis
+
+  ------------------------------
+  12. Text Processing Pipeline
+  ------------------------------
+
+Step 1: Convert text to lowercase Step 2: Remove punctuation Step 3:
+Remove numbers Step 4: Tokenization Step 5: Remove stopwords Step 6:
+Apply stemming or lemmatization Step 7: Reconstruct processed text
+
+  ------------------------
+  13. Evaluation Metrics
+  ------------------------
+
+The model performance is evaluated using:
+
+Accuracy Score: Measures the percentage of correct predictions.
+
+Precision: Measures how many predicted positive results are correct.
+
+Recall: Measures how many actual positive cases were identified.
+
+F1 Score: The harmonic mean of precision and recall.
+
+  ------------------------------
+  14. Advantages of the System
+  ------------------------------
+
+• Automates sentiment detection in news articles • Saves time in
+analyzing large volumes of news • Easy to implement and understand •
+Demonstrates practical use of NLP techniques • Can be expanded into
+real-time news monitoring systems
+
+  -----------------
+  15. Limitations
+  -----------------
+
+• Accuracy depends on dataset quality • Limited to English text • Cannot
+fully understand sarcasm or complex context • Small datasets may reduce
+model performance
+
+  -------------------------
+  16. Future Enhancements
+  -------------------------
+
+• Real-time news API integration • Deep learning models (LSTM / BERT) •
+Web-based interface using Flask or Streamlit • Visualization dashboards
+for sentiment trends • Multi-language sentiment analysis
+
+  ----------------
+  17. Conclusion
+  ----------------
+
+The News Sentiment Analyzer demonstrates how Natural Language Processing
+and Machine Learning can be used to automatically analyze the sentiment
+of news content.
+
+By combining text preprocessing, TF-IDF feature extraction, and the
+Multinomial Naive Bayes algorithm, the system can efficiently classify
+news into positive, negative, or neutral sentiment categories.
+
+This project provides a strong foundation for understanding NLP
+pipelines and can be extended into more advanced AI-powered news
+analysis systems.
+
+  ----------------
+  18. References
+  ----------------
+
+Scikit-learn Documentation: https://scikit-learn.org/stable/
+
+NLTK Documentation: https://www.nltk.org/
+
+Pandas Documentation: https://pandas.pydata.org/
+
+Kaggle Datasets: https://www.kaggle.com/datasets
